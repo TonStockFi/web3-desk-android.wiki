@@ -1,1 +1,3 @@
-Welcome to the web3-desk-android wiki!
+Web3 Desk 远程控制是一个专门为Web3设计的点对点加密远程终端控制方案
+
+image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[Home]
