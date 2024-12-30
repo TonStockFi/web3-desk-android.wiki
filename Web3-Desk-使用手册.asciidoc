@@ -36,6 +36,3 @@ image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/devices.p
 输入设备ID和一次性密码 点击 连接 按钮
 
 
-
-
-
