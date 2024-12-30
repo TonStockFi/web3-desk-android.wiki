@@ -4,10 +4,6 @@
 ## 安装
 打开 https://explorer.web3r.site/#WEB3_REMOTE[安装页面] 点击“立即安装”，使用安卓设备扫描二维码下载安装文件
 
-## 启动服务
-image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[Home]
-
-点击 主页面 》 设置 》 扫描服务端地址
 
 ## 获取服务端地址
 
@@ -17,5 +13,17 @@ image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[
 
 image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/server_url.png[ServerUrl]
 
+点击以 ws://开头的按钮，会出现一个包含二维码的侧边栏
+
+
+image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[Home]
+
+使用 Web3 Desk 》设置 》扫描服务端地址 
+
+
+
+## 启动服务
+
+启动服务需要授权“屏幕录制”和“输入控制”
 
 
