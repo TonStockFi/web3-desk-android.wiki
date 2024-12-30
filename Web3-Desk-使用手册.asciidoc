@@ -13,3 +13,8 @@ image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[
 
 下载 https://explorer.web3r.site/#WEB3_EXPLORER[Web3 Explorer]
 
+打开 Web3 Explorer
+image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/server_url.png[ServerUrl]
+
+
+
