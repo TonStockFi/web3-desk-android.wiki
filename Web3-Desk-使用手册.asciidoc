@@ -1,6 +1,15 @@
 # Web3 Desk 远程控制是一个专门为Web3设计的点对点加密远程终端控制方案
 
-image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[Home]
 
 ## 安装
 打开 https://explorer.web3r.site/#WEB3_REMOTE[安装页面] 点击“立即安装”，使用安卓设备扫描二维码下载安装文件
+
+## 启动服务
+image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[Home]
+
+点击 主页面 》 设置 》 扫描服务端地址
+
+## 获取服务端地址
+
+下载 https://explorer.web3r.site/#WEB3_EXPLORER[Web3 Explorer]
+
