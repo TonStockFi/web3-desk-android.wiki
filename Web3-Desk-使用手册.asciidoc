@@ -1,4 +1,7 @@
-# Web3 Desk 远程控制是一个专门为Web3设计的点对点加密远程终端控制方案
+# Web3 Desk使用手册
+
+
+Web3 Desk 远程控制是一个专门为Web3设计的点对点加密远程终端控制方案
 
 
 ## 安装
@@ -25,5 +28,14 @@ image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[
 ## 启动服务
 
 启动服务需要授权“屏幕录制”和“输入控制”
+
+## 连接设备
+
+image::https://github.com/TonStockFi/web3-desk-android/raw/main/assets/home.jpg[Home]
+
+输入设备ID和一次性密码 点击 连接 按钮
+
+
+
 
 
